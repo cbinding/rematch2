@@ -3,11 +3,7 @@
 # python cache files
 *.pyc
 # local testing data input and output
-/data/ads/*
-/data/oasis/*
-/data/gotriple/*
-!data/gotriple/ner-output*
-!data/gotriple/ie-output*
+/data/*
 !data/athena/*
 
 # output from running planemo on the Galaxy tool wrappers
