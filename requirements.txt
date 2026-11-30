@@ -11,7 +11,7 @@ ipywidgets>=7.7.0 # used in Python notebooks for interactive widgets
 xhtml2pdf # used for converting HTML to PDF
 regex # alt regex library - supports named entity groups e.g. {Dash_Punctuation}
 jsondiff
-
+unidecode>=1.4.0
 brotli # for JSON Periodo import (returns brotli compressed data)
 python-slugify # for constructing valid filenames from record identifiers
 #spacy>=3.7.2  # for NER/IE
